@@ -6,3 +6,4 @@ Cross-IDE developer & AI agent skills for engineering workflows (Antigravity, Cl
 
 | Skill | Track | Description |
 | --- | --- | --- |
+| `dimensional-unit-consistency-checker` | `cross_ide_agents` | Engineering Script Dimensional-Unit & SI Conversion Consistency Checker |
